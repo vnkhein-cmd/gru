@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Frontend</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="navbar"></div>
+    <div class="app-layout">
+        <div id="sidebar"></div>
+            <main class="content">
+            <section class="page-heading">
+                <div>
+                    <h1>Inventory Home</h1>
+                    <p>Welcome to the IIoT inventory monitoring dashboard. Use the links below to open each app page.</p>
+                </div>
+            </section>
+            <section class="card home-grid">
+                <a class="home-card" href="dashboard.html">
+                    <h2>Dashboard</h2>
+                    <p>View tank performance, alarms, and recent activity.</p>
+                </a>
+                <a class="home-card" href="tanks.html">
+                    <h2>Tanks</h2>
+                    <p>Browse tank inventory, sensor data, and status details.</p>
+                </a>
+                <a class="home-card" href="history.html">
+                    <h2>History</h2>
+                    <p>Review the timeline of tank readings and system events.</p>
+                </a>
+                <a class="home-card" href="alarms.html">
+                    <h2>Alarms</h2>
+                    <p>Inspect active alarms and alarms history.</p>
+                </a>
+                <a class="home-card" href="users.html">
+                    <h2>Users</h2>
+                    <p>Manage users, roles, and account access.</p>
+                </a>
+                <a class="home-card" href="settings.html">
+                    <h2>Settings</h2>
+                    <p>Update system and account preferences.</p>
+                </a>
+                <a class="home-card" href="profile.html">
+                    <h2>Profile</h2>
+                    <p>View your profile details and account settings.</p>
+                </a>
+                <a class="home-card" href="login.html">
+                    <h2>Login</h2>
+                    <p>Sign in to access secure inventory features.</p>
+                </a>
+            </section>
+        </main>
+    </div>
+    <div id="footer"></div>
+
+    <script src="./js/components.js"></script>
+    <script src="./js/api.js"></script>
+    <script>
+        window.initLayout();
+    </script>
+</body>
+</html>
