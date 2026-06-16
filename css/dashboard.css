@@ -1,0 +1,41 @@
+/* Dashboard-specific styles */
+.dashboard-container {
+    display: grid;
+    gap: 24px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.dashboard-panel {
+    padding: 24px;
+    background: rgba(15, 23, 42, 0.95);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.15);
+}
+
+.dashboard-panel h2 {
+    margin-bottom: 14px;
+}
+
+.chart-card {
+    min-height: 260px;
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+}
+
+.chart-card small {
+    display: block;
+    margin-top: 8px;
+    color: var(--muted);
+}
+
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
